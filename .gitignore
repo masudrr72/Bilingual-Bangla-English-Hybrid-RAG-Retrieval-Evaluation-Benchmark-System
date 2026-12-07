@@ -1,0 +1,8 @@
+.env
+env/
+venv/
+.venv/
+dualrag/
+data/
+selfnote.txt
+__pycache__/
