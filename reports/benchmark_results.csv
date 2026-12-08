@@ -1,0 +1,5 @@
+﻿Retrieval Pipeline,Hit@5,MRR,NDCG@5,Avg Latency (ms)
+bm25,0.9091,0.7841,0.7949,0.15
+dense,1.0,0.8939,0.921,14.21
+hybrid_rrf,1.0,0.8523,0.869,14.59
+hybrid_rerank,1.0,0.9318,0.9497,5901.87

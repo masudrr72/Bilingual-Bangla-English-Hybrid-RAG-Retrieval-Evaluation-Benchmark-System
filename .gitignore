@@ -6,3 +6,5 @@ dualrag/
 data/
 selfnote.txt
 __pycache__/
+gen_output.txt
+.DS_Store
