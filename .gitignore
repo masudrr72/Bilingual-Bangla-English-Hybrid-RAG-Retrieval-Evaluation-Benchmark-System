@@ -3,7 +3,6 @@ env/
 venv/
 .venv/
 dualrag/
-data/
 selfnote.txt
 __pycache__/
 gen_output.txt
