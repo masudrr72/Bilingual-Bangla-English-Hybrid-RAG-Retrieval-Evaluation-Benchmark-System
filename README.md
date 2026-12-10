@@ -57,3 +57,12 @@ python -m src.build_eval_dataset
 python -m src.evaluate
 streamlit run app.py
 ```
+
+
+🌐 Live Interactive Demo
+
+Test the bilingual retrieval engine and explore the automated evaluation charts directly in your browser:
+👉 Launch Bilingual Hybrid RAG & Benchmark App: https://bilingual-rag-retriever-by-mr.streamlit.app
+• Tab 1 (Interactive Q&A): Query noisy Bangla, English, and Banglish documents across 5 Bangladeshi domains (Fintech/MFS, Telecom, E-Commerce, HR, Agri-Fintech) and compare BM25, Dense, Hybrid RRF, and Hybrid + Cross-Encoder Re-Ranking in real time.
+• Tab 2 (Evaluation & Ablation Dashboard): Inspect interactive Plotly comparisons (Hit@5, MRR, NDCG@5, latency) and full 25-query LLM-as-a-Judge faithfulness logs.
+
